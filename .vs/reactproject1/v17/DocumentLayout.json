@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|c:\\users\\jx.tam\\onedrive - biosensors interventional technologies pte ltd\\desktop\\program\\portfolio\\reactproject1\\src\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|solutionrelative:src\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|c:\\users\\jx.tam\\onedrive - biosensors interventional technologies pte ltd\\desktop\\program\\portfolio\\reactproject1\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|solutionrelative:src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|c:\\users\\jx.tam\\onedrive - biosensors interventional technologies pte ltd\\desktop\\program\\portfolio\\reactproject1\\src\\data\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|solutionrelative:src\\data\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|c:\\users\\jx.tam\\onedrive - biosensors interventional technologies pte ltd\\desktop\\program\\portfolio\\reactproject1\\src\\pages\\style\\homepage.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|solutionrelative:src\\pages\\style\\homepage.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|c:\\users\\jx.tam\\onedrive - biosensors interventional technologies pte ltd\\desktop\\program\\portfolio\\reactproject1\\src\\pages\\homepage.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|solutionrelative:src\\pages\\homepage.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|c:\\users\\jx.tam\\onedrive - biosensors interventional technologies pte ltd\\desktop\\program\\portfolio\\reactproject1\\src\\components\\common\\style\\navbar.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|solutionrelative:src\\components\\common\\style\\navbar.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|c:\\users\\jx.tam\\onedrive - biosensors interventional technologies pte ltd\\desktop\\program\\portfolio\\reactproject1\\src\\components\\common\\navbar.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|solutionrelative:src\\components\\common\\navbar.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|c:\\users\\jx.tam\\onedrive - biosensors interventional technologies pte ltd\\desktop\\program\\portfolio\\reactproject1\\src\\data\\user.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|solutionrelative:src\\data\\user.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|c:\\users\\jx.tam\\onedrive - biosensors interventional technologies pte ltd\\desktop\\program\\portfolio\\reactproject1\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|solutionrelative:src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|c:\\users\\jx.tam\\onedrive - biosensors interventional technologies pte ltd\\desktop\\program\\portfolio\\reactproject1\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{578D81B4-7380-4C24-88AA-5B59D74FF92F}|reactproject1.esproj|solutionrelative:src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "user.js",
+              "DocumentMoniker": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\data\\user.js",
+              "RelativeDocumentMoniker": "src\\data\\user.js",
+              "ToolTip": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\data\\user.js",
+              "RelativeToolTip": "src\\data\\user.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-15T09:38:09.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "main.jsx",
+              "DocumentMoniker": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\main.jsx",
+              "RelativeDocumentMoniker": "src\\main.jsx",
+              "ToolTip": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\main.jsx",
+              "RelativeToolTip": "src\\main.jsx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-01-15T07:54:08.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.css",
+              "DocumentMoniker": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\App.css",
+              "RelativeDocumentMoniker": "src\\App.css",
+              "ToolTip": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\App.css",
+              "RelativeToolTip": "src\\App.css",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAABoAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-15T06:54:02.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "styles.css",
+              "DocumentMoniker": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\data\\styles.css",
+              "RelativeDocumentMoniker": "src\\data\\styles.css",
+              "ToolTip": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\data\\styles.css",
+              "RelativeToolTip": "src\\data\\styles.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-15T07:58:45.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.css",
+              "DocumentMoniker": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\index.css",
+              "RelativeDocumentMoniker": "src\\index.css",
+              "ToolTip": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\index.css",
+              "RelativeToolTip": "src\\index.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-15T07:59:32.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "homepage.css",
+              "DocumentMoniker": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\pages\\style\\homepage.css",
+              "RelativeDocumentMoniker": "src\\pages\\style\\homepage.css",
+              "ToolTip": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\pages\\style\\homepage.css",
+              "RelativeToolTip": "src\\pages\\style\\homepage.css",
+              "ViewState": "AQIAAIQAAAAAAAAAAAAAAA8AAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-15T07:59:30.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "navBar.jsx",
+              "DocumentMoniker": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\components\\common\\navBar.jsx",
+              "RelativeDocumentMoniker": "src\\components\\common\\navBar.jsx",
+              "ToolTip": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\components\\common\\navBar.jsx",
+              "RelativeToolTip": "src\\components\\common\\navBar.jsx",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAmwCcAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-01-15T07:24:25.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "navBar.css",
+              "DocumentMoniker": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\components\\common\\style\\navBar.css",
+              "RelativeDocumentMoniker": "src\\components\\common\\style\\navBar.css",
+              "ToolTip": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\components\\common\\style\\navBar.css",
+              "RelativeToolTip": "src\\components\\common\\style\\navBar.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-15T07:23:45.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "homepage.jsx",
+              "DocumentMoniker": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\pages\\homepage.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\homepage.jsx",
+              "ToolTip": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\pages\\homepage.jsx",
+              "RelativeToolTip": "src\\pages\\homepage.jsx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-01-15T07:14:18.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.jsx",
+              "DocumentMoniker": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\App.jsx",
+              "RelativeDocumentMoniker": "src\\App.jsx",
+              "ToolTip": "C:\\Users\\jx.tam\\OneDrive - Biosensors Interventional Technologies Pte Ltd\\Desktop\\Program\\Portfolio\\reactproject1\\src\\App.jsx",
+              "RelativeToolTip": "src\\App.jsx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-01-15T06:54:06.888Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
